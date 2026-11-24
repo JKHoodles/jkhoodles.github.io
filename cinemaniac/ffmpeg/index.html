@@ -24,12 +24,12 @@
 
   <h2>Download</h2>
   <p><a href="cinemaniac-ffmpeg-9.0.2-source.tar.gz">cinemaniac-ffmpeg-9.0.2-source.tar.gz</a> (12 MB)<br>
-  SHA-256: <code>e5d2104abce667df66d7f0f060315786ee890e0b4bf6c986aef60597ab353520</code></p>
+  SHA-256: <code>a8162c0dcf523b3b1f8a0d8af74b3719fbeaf8de8ea2fcbd69562a259a33be52</code></p>
   <p>It contains:</p>
   <ul>
     <li><code>ffmpeg-9.0.2.tar.xz</code>: the unmodified upstream source, as published at <a href="https://ffmpeg.org/releases/">ffmpeg.org/releases</a> (SHA-256 <code>8c3850283eb25fa026482078a04051e0be17347b09ef81a0849bec15a96e002e</code>).</li>
     <li><code>build-ffmpeg.sh</code>: the exact script that configures and builds the libraries.</li>
-    <li><code>patches/ffmpeg/</code>: the build fix applied before configuring (the visionOS VideoToolbox pixel-buffer key, which visionOS doesn't have; iOS builds are unaffected). The build script applies it.</li>
+    <li><code>patches/ffmpeg/</code>: the build fix applied before configuring (the visionOS VideoToolbox pixel-buffer key, which visionOS doesn't have; iOS builds are unaffected). The patch and the changed line in <code>libavcodec/videotoolbox.c</code> say who changed it and when. The build script applies it.</li>
     <li><code>FFMPEG_BUILD_INFO.md</code>: the configure flags and the toolchain used for the shipped build.</li>
     <li><code>COPYING.LGPLv2.1</code>: the licence.</li>
     <li><code>README.md</code>: how to rebuild the libraries and replace them.</li>
